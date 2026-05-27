@@ -1,13 +1,13 @@
 <?php
 /**
  * Plugin Name:       Search Permalink
- * Plugin URI:        https://randomwire.com/plugins/search-permalink/
+ * Plugin URI:        https://github.com/randomwire/search-permalink
  * Description:       Transform search URLs from /?s=search+term to /search/search-term/ for better SEO.
  * Version:           1.0.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            David Gilbert
- * Author URI:        https://randomwire.com/
+ * Author URI:        https://randomwire.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       search-permalink
@@ -211,6 +211,7 @@ function search_permalink_settings_sanitize( $input ) {
  * Flush rewrite rules on settings save.
  */
 function search_permalink_flush_rules_on_save() {
+    // Note: Nonce verification handled by Settings API (register_setting).
     if ( isset( $_POST['search_permalink_base'] ) ) {
         // Schedule flush for next page load
         update_option( 'search_permalink_flush_rules', true );
