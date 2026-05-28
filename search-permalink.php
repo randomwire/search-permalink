@@ -3,7 +3,7 @@
  * Plugin Name:       Search Permalink
  * Plugin URI:        https://github.com/randomwire/search-permalink
  * Description:       Transform search URLs from /?s=search+term to /search/search-term/ for better SEO.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            David Gilbert
@@ -246,3 +246,20 @@ function search_permalink_deactivate() {
     flush_rewrite_rules();
 }
 register_deactivation_hook( __FILE__, 'search_permalink_deactivate' );
+
+/**
+ * Append a Donate link to this plugin's row on the Plugins page.
+ *
+ * @param string[] $links Existing row meta.
+ * @param string   $file  Plugin file being filtered.
+ * @return string[]
+ */
+function search_permalink_plugin_row_meta( $links, $file ) {
+    if ( plugin_basename( __FILE__ ) === $file ) {
+        $links[] = '<a href="https://ko-fi.com/randomwire" target="_blank" rel="noopener noreferrer">'
+            . esc_html__( 'Donate', 'search-permalink' )
+            . '</a>';
+    }
+    return $links;
+}
+add_filter( 'plugin_row_meta', 'search_permalink_plugin_row_meta', 10, 2 );

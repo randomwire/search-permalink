@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-05-28
+
+- Add a Donate link to the plugin's row on the Plugins admin page, matching other Randomwire plugins.
+
 ## 1.0.0 - 2026-01-23
 
 - Initial public release

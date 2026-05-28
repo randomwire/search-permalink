@@ -5,7 +5,7 @@ Tags: search, permalink, seo, url, rewrite
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,9 @@ The plugin removes its settings from the database on uninstall for a complete cl
 1. Settings field on the Permalinks page
 
 == Changelog ==
+
+= 1.0.1 =
+* Add a Donate link to the plugin's row on the Plugins admin page, matching other Randomwire plugins.
 
 = 1.0.0 =
 * Initial release
