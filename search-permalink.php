@@ -18,6 +18,9 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
+require_once __DIR__ . '/includes/updater.php';
+randomwire_init_github_updater( __FILE__ );
+
 /**
  * Get the search base slug.
  *
