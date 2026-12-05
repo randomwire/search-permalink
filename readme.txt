@@ -3,9 +3,9 @@ Contributors: randomwire
 Donate link: https://ko-fi.com/randomwire
 Tags: search, permalink, seo, url, rewrite
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -87,6 +87,11 @@ The plugin removes its settings from the database on uninstall for a complete cl
 1. Settings field on the Permalinks page
 
 == Changelog ==
+
+= 1.0.2 =
+* Updated the bundled Plugin Update Checker library to 6.0 (newer Markdown parser for release notes, a security precaution).
+* Tested with WordPress 7.1.
+* Packaging uses the current shared build script.
 
 = 1.0.1 =
 * Add a Donate link to the plugin's row on the Plugins admin page, matching other Randomwire plugins.
