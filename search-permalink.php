@@ -3,7 +3,7 @@
  * Plugin Name:       Search Permalink
  * Plugin URI:        https://github.com/randomwire/search-permalink
  * Description:       Transform search URLs from /?s=search+term to /search/search-term/ for better SEO.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            David Gilbert
